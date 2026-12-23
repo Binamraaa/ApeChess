@@ -193,7 +193,7 @@
         {
           "uci": "f8b4",
           "best": true,
-          "why": "Bishop to b4 comes out with purpose: it pins the knight and fights for the e4 square."
+          "why": "Bishop to b4 comes out with purpose: the knight on c3 can’t move without exposing its king (that’s called a pin), and the bishop fights for the e4 square."
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "uci": "d5g2",
-          "why": "Taking the g2 pawn walks the queen into a trap: Qf3 and she’s in serious trouble."
+          "why": "Taking the g2 pawn just loses the queen: White’s bishop on f1 guards g2. Always check who guards a pawn before you grab it."
         },
         {
           "uci": "d5a5",

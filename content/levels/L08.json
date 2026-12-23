@@ -104,7 +104,7 @@
       "fen": "r1bq1rk1/ppp2ppp/3p4/5n2/5P2/1P6/PBPPB1PP/R2Q1RK1 w - - 0 1",
       "moves": ["d2d4", "f5e3", "d1d2", "e3f1"],
       "wrong": {
-        "f5d4": "Taking the pawn wins a little. Your knight has a square that hits the queen and a rook at once."
+        "f5d4": "Taking the pawn loses your knight: White’s bishop and queen both guard d4. Your knight has a better square that hits the queen and a rook at once."
       }
     },
     {

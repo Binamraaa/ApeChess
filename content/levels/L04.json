@@ -74,7 +74,7 @@
         "d1f1"
       ],
       "hint": "Your king is still on e1, and Black's queen is lurking on g1. Which special move gets your king out of there and brings a rook into the game?",
-      "explanation": "Castle queenside! Your king steps away to c1, and in the same move your rook lands on d1, guarding the whole back row. Black's queen grabs the bishop on f1, but your rook takes her: a bishop for a queen."
+      "explanation": "Castle queenside! Your king steps to c1 and, in the same move, your rook lands on d1 to guard the back row. If Black's queen grabs the bishop on f1, your rook takes her, and when Black's bishop takes back, your queen takes that too: a rook for a queen."
     }
   ],
   "practice": []

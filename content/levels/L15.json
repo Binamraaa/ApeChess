@@ -24,7 +24,7 @@
       "b3b4"
     ],
     "narration": [
-      "Black's queen grabs the pawn on b4, right in front of your queen. She looks safe: the rook on b8 guards her.",
+      "Black's queen grabs your knight on b4, right in front of your queen. She looks safe: the rook on b8 guards her.",
       "Rook to c8, check! A sacrifice, and the piece that takes it is the rook that guards the queen.",
       "The rook takes on c8 and leaves the b-file. The queen has lost her guard.",
       "Queen takes queen. You dragged the defender away: that's a deflection."
@@ -70,7 +70,7 @@
         "h1h2",
         "d8h4"
       ],
-      "hint": "White's king on h1 is short of space. What if you could drag it onto h2, right on your queen's diagonal?",
+      "hint": "White's king on h1 is short of space. What if you could drag it onto h2, where your queen can reach it via h4?",
       "explanation": "Rook takes h2, check! The king has to take, and that pulls it onto h2. Now queen to h4 is checkmate: your bishop on e3 covers g1, and the queen covers the rest. You lured the king into the open."
     }
   ],

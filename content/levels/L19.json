@@ -74,7 +74,7 @@
         "h7h8q"
       ],
       "hint": "It's a race! Your h-pawn and Black's g-pawn are both close to queening. Who gets there first?",
-      "explanation": "Push, push, queen! Your h-pawn reaches h8 first. In a pawn race, count the moves: whoever queens first usually wins."
+      "explanation": "Push, push, queen! Black queens one move later, but your queen moves first, and her checks soon force a queen trade that leaves your d-pawn running free. In a pawn race, count the moves: one move ahead can decide the game."
     }
   ],
   "practice": []
