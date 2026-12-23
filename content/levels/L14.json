@@ -42,7 +42,7 @@
         "c7d6",
         "b1b6"
       ],
-      "hint": "Black's queen on d6 is the only piece guarding the knight on b6. What if you trade it off?",
+      "hint": "The knight on b6 is guarded by Black's queen and the c7 pawn. Trade queens on d6: which guards are left?",
       "explanation": "Queen takes queen, and after the c-pawn takes back, nothing guards the knight on b6 anymore. Your rook was waiting on the b-file."
     },
     {

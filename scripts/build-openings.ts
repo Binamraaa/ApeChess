@@ -85,7 +85,7 @@ const items: Item[] = [
   {
     id: 'L07-p4',
     line: ['d4', 'Nf6', 'c4', 'e6', 'Nc3'],
-    best: ['Bb4', 'Bishop to b4 comes out with purpose: it pins the knight and fights for the e4 square.'],
+    best: ['Bb4', 'Bishop to b4 comes out with purpose: the knight on c3 can’t move without exposing its king (that’s called a pin), and the bishop fights for the e4 square.'],
     others: [
       ['h5', 'Pawn to h5 weakens your kingside and does nothing for development.'],
       ['Ng4', 'Knight to g4 moves the same piece twice in the opening, and it does nothing there.'],
@@ -115,7 +115,7 @@ const items: Item[] = [
     best: ['Qa5', 'Queen to a5 escapes to a safe square where she still eyes the board. When the queen is chased, find her a safe spot fast.'],
     others: [
       ['Qe5+', 'Queen to e5, check, just invites Be2 or Nge2 and the queen will be chased again.'],
-      ['Qxg2', 'Taking the g2 pawn walks the queen into a trap: Qf3 and she’s in serious trouble.'],
+      ['Qxg2', 'Taking the g2 pawn just loses the queen: White’s bishop on f1 guards g2. Always check who guards a pawn before you grab it.'],
     ],
   },
 ];
