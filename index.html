@@ -2,6 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // The old GitHub address forwards to the new one, keeping the page and query. Runs only on github.io, so it cannot loop.
+      if (location.hostname === 'binamraaa.github.io') {
+        location.replace(
+          'https://apechess.binamrabhusal.com.np' + location.pathname.replace(/^\/ApeChess/i, '') + location.search + location.hash,
+        );
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#f6ebd9" />
     <meta name="description" content="Learn chess the clever way: Bapu the ape shows you why every move works." />

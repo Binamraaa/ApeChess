@@ -20,7 +20,7 @@ ApeChess's own project is `oaqurazkmbpcwnlkpnvw` (Mumbai, free plan). These step
 
 1. **Create a project** at [supabase.com](https://supabase.com/dashboard) (the free plan is fine). Pick a region near your learners, e.g. Mumbai (`ap-south-1`) for Nepal.
 2. **Create the table:** run `supabase/migrations/*_progress.sql` in the dashboard's SQL editor, or `supabase link --project-ref <ref>` and then `supabase db push`.
-3. **Auth → URL configuration:** set the Site URL to `https://binamraaa.github.io/ApeChess/`. Add the redirect URLs `https://binamraaa.github.io/ApeChess/**` and `http://localhost:5173/**`.
+3. **Auth → URL configuration:** set the Site URL to `https://apechess.binamrabhusal.com.np/`. Add the redirect URLs `https://apechess.binamrabhusal.com.np/**`, `https://binamraaa.github.io/ApeChess/**` and `http://localhost:5173/**`.
 4. **Keys:** put the project URL and the **publishable** key (never the secret or `service_role` key) in `.env`:
 
    ```

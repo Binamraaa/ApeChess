@@ -87,4 +87,4 @@ content/levels/ content/puzzles/ scripts/ docs/
 - `?unlock=all` on the app URL opens every level on that device; `?unlock=off` resets.
 - Cloud backup: `src/progress/merge.ts` (pure, tested: snapshot merge; XP per device in `profile.xpBy` so it's never counted twice), `sync.ts` (one sync round, tested with a fake cloud), `cloud.ts` (Supabase client, lazy-loaded; account state; sync triggers). Table + RLS in `supabase/migrations/`. Route `#/account`. Keys in `.env` (publishable key only). Setup, email/SMTP limits: `docs/backend.md`. Any new saved field must go into `Snapshot` and its merge rule.
 - `navigator.storage.persist()` is requested after the first save each session (`src/progress/persist.ts`).
-- Deploy: pushing to `main` runs `.github/workflows/deploy.yml` (tests, build with `BASE_PATH=/<repo>/`, publish to GitHub Pages)
+- Deploy: pushing to `main` runs `.github/workflows/deploy.yml` (tests, build with `BASE_PATH=/<repo>/`, publish to GitHub Pages). The live app is https://apechess.binamrabhusal.com.np/ (Cloudflare Pages builds `main` too); the GitHub Pages copy only forwards there (script in `index.html`)
